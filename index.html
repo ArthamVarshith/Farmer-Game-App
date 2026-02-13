@@ -17,6 +17,7 @@
         width: 100%;
         font-family: Arial, sans-serif;
         overflow: hidden;
+        position: fixed;
       }
 
       .page {
@@ -178,6 +179,10 @@
         flex-wrap: wrap;
         gap: 10px;
         justify-content: center;
+        align-items: center;
+        text-align: center;
+        max-width: 260px;
+        margin: 0 auto;
       }
 
       .collected-bubble {
@@ -209,7 +214,9 @@
     <div
       id="startPage"
       class="page active"
-      style="background-image: url(&quot;johnnaturephotos-wheat-6329586_640.jpg&quot;)"
+      style="
+        background-image: url(&quot;johnnaturephotos-wheat-6329586_640.jpg&quot;);
+      "
     >
       <div class="overlay">
         <h1>
@@ -224,7 +231,9 @@
     <div
       id="formPage"
       class="page"
-      style="background-image: url(&quot;johnnaturephotos-wheat-6329586_640.jpg&quot;)"
+      style="
+        background-image: url(&quot;johnnaturephotos-wheat-6329586_640.jpg&quot;);
+      "
     >
       <div class="overlay">
         <h1>कृपया अपनी जानकारी दें।</h1>
@@ -238,7 +247,9 @@
     <div
       id="instructionPage"
       class="page"
-      style="background-image: url(&quot;ignartonosbg-rice-field-7890204_640.jpg&quot;)"
+      style="
+        background-image: url(&quot;ignartonosbg-rice-field-7890204_640.jpg&quot;);
+      "
     >
       <div class="overlay">
         <h1>
@@ -289,7 +300,9 @@
     <div
       id="failPage"
       class="page"
-      style="background-image: url(&quot;truongdinhanh-agriculture-9939844_640.jpg&quot;)"
+      style="
+        background-image: url(&quot;truongdinhanh-agriculture-9939844_640.jpg&quot;);
+      "
     >
       <div class="overlay">
         <h1>बहुत देर हो गई! फिर से कोशिश करें!</h1>
@@ -301,7 +314,9 @@
     <div
       id="endPage"
       class="page"
-      style="background-image: url(&quot;jupilu-countryside-6700296_640.jpg&quot;)"
+      style="
+        background-image: url(&quot;jupilu-countryside-6700296_640.jpg&quot;);
+      "
     >
       <div class="overlay">
         <h1>🎉 आपने सभी चरण सफलतापूर्वक पूरे कर लिए! 🎉</h1>
@@ -398,6 +413,8 @@
         video.muted = true;
         video.loop = true;
         video.playsInline = true;
+        video.preload = "auto";
+        video.disablePictureInPicture = true;
         video.className = "bg-video";
 
         document.getElementById("challengePage").appendChild(video);
@@ -466,13 +483,6 @@
                   }),
                 });
                 goToPage("endPage");
-
-                setTimeout(() => {
-                  const msg = encodeURIComponent(
-                    `Hello Krittya! I am ${currentUserName}`,
-                  );
-                  window.location.href = `https://wa.me/919182879315?text=${msg}`;
-                }, 2000);
               }, 3000);
             }, 5000);
           }, 5000);
@@ -547,3 +557,8 @@
     </script>
   </body>
 </html>
+<link rel="preload" as="video" href="/16685-274413239_tiny.mp4">
+<link rel="preload" as="video" href="/17285-280038627_tiny.mp4">
+<link rel="preload" as="video" href="/184808-874264370_tiny.mp4">
+<link rel="preload" as="video" href="/232561_tiny.mp4">
+<link rel="preload" as="video" href="/59483-493557880_tiny.mp4">
